@@ -83,6 +83,7 @@ function startRun() {
   game = createGame(seed);
   game.bestDistanceM = best;
   game.auto = auto;
+  window.__game = game; // keep the debug handle pointing at the live game
   game.state = 'playing';
   audio.unlock();
   audio.gobble();
